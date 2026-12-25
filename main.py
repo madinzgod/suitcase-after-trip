@@ -1,11 +1,11 @@
 """A tired suitcase speaks after the trip.
 
-Version 3: aspirational packing, carried both ways.
+Version 4: left by the door, still fermenting politely.
 """
 
 import os
 
-LINE = "You packed for someone who exercises, then made me carry the unused shoes and the evidence home."
+LINE = "Eight days unopened by the door, still holding your wet swimsuit — open me or start paying rent."
 
 
 def main() -> None:
