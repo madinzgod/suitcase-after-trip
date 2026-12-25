@@ -1,11 +1,11 @@
 """A tired suitcase speaks after the trip.
 
-Version 4: left by the door, still fermenting politely.
+Version 5: sat on, stuffed, abandoned by the door. Full report.
 """
 
 import os
 
-LINE = "Eight days unopened by the door, still holding your wet swimsuit — open me or start paying rent."
+LINE = "You sat on me to zip me, made me carry a snow globe home, then left me unopened by the door for a week — I know what I smell like."
 
 
 def main() -> None:
