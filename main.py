@@ -1,11 +1,11 @@
 """A tired suitcase speaks after the trip.
 
-Version 1: sat on, then blamed for the weight.
+Version 2: the mugs got protection. The socks got me.
 """
 
 import os
 
-LINE = "You sat on me to close me, then acted surprised I came home heavier."
+LINE = "I carried three souvenir mugs and your dirty socks; only the mugs got bubble wrap."
 
 
 def main() -> None:
