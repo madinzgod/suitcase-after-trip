@@ -1,11 +1,11 @@
 """A tired suitcase speaks after the trip.
 
-Version 2: the mugs got protection. The socks got me.
+Version 3: aspirational packing, carried both ways.
 """
 
 import os
 
-LINE = "I carried three souvenir mugs and your dirty socks; only the mugs got bubble wrap."
+LINE = "You packed for someone who exercises, then made me carry the unused shoes and the evidence home."
 
 
 def main() -> None:
